@@ -9,7 +9,6 @@ import { cn } from '@/lib/utils'
 const menuItems = [
     { name: 'Services', href: '#services' },
     { name: 'About', href: '#about' },
-    { name: 'Achievements', href: '#achievements' },
     { name: 'Contact', href: '#contact' },
 ]
 

@@ -17,6 +17,9 @@ import {
 import { BentoCard, BentoGrid } from "@/components/ui/bento-grid";
 import { Badge } from "@/components/ui/badge";
 import { Component as ColorfulBentoGrid } from "@/components/colorful-bento-grid";
+import { Component as Footer } from "@/components/footer-taped-design";
+import { Contact2 } from "@/components/contact-2";
+import { About3 } from "@/components/about-3";
 
 const features = [ 
   { 
@@ -77,7 +80,7 @@ export default function Home() {
       <Spotlight />
       <Header />
       {/* Hero Section */}
-      <section className="relative overflow-hidden min-h-screen flex items-center">
+      <section className="relative overflow-hidden min-h-screen flex items-center overflow-x-hidden">
         {/* Grid Pattern Background */}
         <GridPattern
           width={60}
@@ -110,7 +113,7 @@ export default function Home() {
           }}
           className="relative mx-auto max-w-7xl px-6 pt-32 sm:pt-40 pb-16 w-full"
         >
-          <div className="mx-auto text-center flex flex-col justify-center" style={{ minHeight: 'calc(100vh - 12rem)', width: '100%', overflow: 'visible', padding: '0 1rem', maxWidth: 'none' }}>
+          <div className="mx-auto text-center flex flex-col justify-center max-w-full" style={{ minHeight: 'calc(100vh - 12rem)' }}>
             {/* Logo */}
             <div className="mb-4 sm:mb-6">
               <Image
@@ -124,15 +127,14 @@ export default function Home() {
             </div>
             
             {/* Main Heading */}
-            <h1 className="text-3xl tracking-tight sm:text-6xl lg:text-9xl mb-4 sm:mb-6 py-2 sm:py-3" style={{
+            <h1 className="text-3xl tracking-tight sm:text-6xl lg:text-9xl mb-4 sm:mb-6 py-2 sm:py-3 break-words" style={{
               background: 'linear-gradient(135deg, #4a5568 0%, #a0aec0 50%, #e2e8f0 100%)',
               WebkitBackgroundClip: 'text',
               WebkitTextFillColor: 'transparent',
               backgroundClip: 'text',
               fontFamily: 'Helvetica, Arial, sans-serif',
               fontWeight: 'bold',
-              lineHeight: '1.2',
-              overflow: 'visible'
+              lineHeight: '1.2'
             }}>
               JALE CONSULTANCY
             </h1>
@@ -163,8 +165,49 @@ export default function Home() {
         </motion.div>
       </section>
 
+      {/* Our Impact in Numbers Section */}
+      <section className="py-20 px-4 bg-white overflow-x-hidden">
+        <div className="max-w-7xl mx-auto">
+          <div className="relative overflow-hidden rounded-xl bg-white/10 backdrop-blur-md border border-white/20 shadow-xl p-10 md:p-16">
+            <div className="flex flex-col gap-4 text-center md:text-left">
+              <h2 className="text-4xl font-semibold">Our Impact in Numbers</h2>
+              <p className="max-w-screen-sm text-muted-foreground">
+                Creating lasting impact through training, advisory, and research services across Ethiopia.
+              </p>
+            </div>
+            <div className="mt-10 flex flex-wrap justify-between gap-10 text-center">
+              <div className="flex flex-col gap-4">
+                <p>Jobs Created</p>
+                <span className="text-4xl font-semibold md:text-5xl">
+                  2000+
+                </span>
+              </div>
+              <div className="flex flex-col gap-4">
+                <p>Enterprises Supported</p>
+                <span className="text-4xl font-semibold md:text-5xl">
+                  500+
+                </span>
+              </div>
+              <div className="flex flex-col gap-4">
+                <p>Access to Finance</p>
+                <span className="text-4xl font-semibold md:text-5xl">
+                  ETB 107M+
+                </span>
+              </div>
+              <div className="flex flex-col gap-4">
+                <p>Years of Experience</p>
+                <span className="text-4xl font-semibold md:text-5xl">
+                  15+
+                </span>
+              </div>
+            </div>
+            <div className="pointer-events-none absolute -top-1 right-1 z-10 hidden h-full w-full bg-[linear-gradient(to_right,hsl(var(--muted-foreground))_1px,transparent_1px),linear-gradient(to_bottom,hsl(var(--muted-foreground))_1px,transparent_1px)] bg-[size:80px_80px] opacity-15 [mask-image:linear-gradient(to_bottom_right,#000,transparent,transparent)] md:block"></div>
+          </div>
+        </div>
+      </section>
+
       {/* Services Section */}
-      <section id="services" className="py-20 px-4 bg-white">
+      <section id="services" className="py-20 px-4 bg-white overflow-x-hidden">
         <div className="max-w-7xl mx-auto">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -193,7 +236,7 @@ export default function Home() {
       </section>
 
       {/* Supports for Our Clients Section */}
-      <section className="py-20">
+      <section className="py-20 overflow-x-hidden">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <div className="flex justify-center mb-4">
@@ -213,6 +256,67 @@ export default function Home() {
           <ColorfulBentoGrid />
         </div>
       </section>
+
+      {/* About Us Section */}
+       <About3 
+         title="About JALE Consultancy"
+         description="JALE Consultancy Service is a business, entrepreneurship, management, finance and social affairs consulting firm established by certified professionals with over 15 years of experience."
+         mainImage={{
+           src: "/jaleteam.png",
+           alt: "JALE Consultancy Team"
+         }}
+         secondaryImage={{
+           src: "/Jale Logo PNG.png",
+           alt: "JALE Consultancy Office"
+         }}
+         breakout={{
+           src: "/Jale Logo PNG.png",
+           alt: "JALE Consultancy Logo",
+           title: "Empowering Businesses Since 2010",
+           description: "Providing training, consulting, and research services to private, government, and non-government organizations in areas of business, management, entrepreneurship, and social affairs.",
+           buttonText: "Contact Us",
+           buttonUrl: "#contact"
+         }}
+        
+    
+       />
+
+      {/* Contact Section */}
+      <section id="contact" className="py-20 px-4 bg-gray-50">
+        <div className="max-w-7xl mx-auto">
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8 }}
+            viewport={{ once: true }}
+            className="text-center mb-16"
+          >
+            <div className="flex justify-center mb-4">
+              <div className="bg-gradient-to-r from-sky-400 to-indigo-600 rounded-full p-[2px] flex items-center justify-center">
+                <Badge className="bg-white hover:bg-white text-gray-900 rounded-full border-none">
+                  Contact Us
+                </Badge>
+              </div>
+            </div>
+            <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6" style={{fontFamily: 'Helvetica, Arial, sans-serif'}}>
+              Get in Touch
+            </h2>
+            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+              Ready to transform your business? Contact JALE Consultancy for professional consulting services.
+            </p>
+          </motion.div>
+          
+          <Contact2 
+            title=""
+            description=""
+            phone="+251 913 518 578 / +251 905 464 570"
+            email="tamiratwoldesenbet@gmail.com"
+            web={{ label: "JALE Consultancy", url: "/" }}
+          />
+        </div>
+      </section>
+      
+      <Footer />
     </div>
   );
 }

@@ -1,0 +1,27 @@
+{
+  "name": "JALE CONSULTANCY - Professional Business Consulting Services",
+  "short_name": "JALE CONSULTANCY",
+  "description": "Leading business, entrepreneurship, and social development consulting firm in Ethiopia",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2e368f",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon-jale.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/favicon-jale.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable any"
+    }
+  ],
+  "categories": ["business", "consulting", "finance", "education"],
+  "lang": "en",
+  "dir": "ltr"
+}

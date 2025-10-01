@@ -11,7 +11,17 @@ import {
   RocketIcon, 
   BookmarkIcon, 
   HomeIcon, 
-  PersonIcon, 
+  PersonIcon,
+  BarChartIcon,
+  LightningBoltIcon,
+  GlobeIcon,
+  TargetIcon,
+  MagnifyingGlassIcon,
+  LayersIcon,
+  CubeIcon,
+  DashboardIcon,
+  ReaderIcon,
+  ClipboardIcon
 } from "@radix-ui/react-icons"; 
 
 import { BentoCard, BentoGrid } from "@/components/ui/bento-grid";
@@ -20,47 +30,88 @@ import { Component as ColorfulBentoGrid } from "@/components/colorful-bento-grid
 import { Component as Footer } from "@/components/footer-taped-design";
 import { Contact2 } from "@/components/contact-2";
 import { About3 } from "@/components/about-3";
+import { OurTeam } from "@/components/our-team";
 
 const features = [ 
   { 
-    Icon: GearIcon, 
+    Icon: BarChartIcon, 
     name: "Business and Financial Consulting", 
     description: "Providing tailored solutions to private companies, NGOs, and government bodies.", 
     href: "/", 
     background: <img className="absolute -right-20 -top-20 opacity-60" />, 
-    className: "lg:row-start-1 lg:row-end-4 lg:col-start-2 lg:col-end-3", 
+    className: "lg:row-start-1 lg:row-end-3 lg:col-start-1 lg:col-end-2", 
   }, 
   { 
     Icon: RocketIcon, 
-    name: "Entrepreneurship Development", 
+    name: "Entrepreneurship Development and Business Growth", 
     description: "Supporting SMEs and startups through advisory services, training, and mentorship.", 
     href: "/", 
     background: <img className="absolute -right-20 -top-20 opacity-60" />, 
-    className: "lg:col-start-1 lg:col-end-2 lg:row-start-1 lg:row-end-3", 
+    className: "lg:col-start-2 lg:col-end-3 lg:row-start-1 lg:row-end-2", 
   }, 
   { 
-    Icon: BookmarkIcon, 
-    name: "Skill Development", 
-    description: "Delivering vocational training and workforce development programs.", 
+    Icon: LightningBoltIcon, 
+    name: "Strategic Planning and Business Development", 
+    description: "Helping organizations develop comprehensive strategies for growth and sustainability.", 
+    href: "/", 
+    background: <img className="absolute -right-20 -top-20 opacity-60" />, 
+    className: "lg:col-start-3 lg:col-end-4 lg:row-start-1 lg:row-end-2", 
+  }, 
+  { 
+    Icon: LayersIcon, 
+    name: "Agriculture and Supply Chain Management", 
+    description: "Offering insights and solutions to enhance productivity and competitiveness.", 
     href: "/", 
     background: <img className="absolute -right-20 -top-20 opacity-60" />, 
     className: "lg:col-start-1 lg:col-end-2 lg:row-start-3 lg:row-end-4", 
   }, 
   { 
-    Icon: HomeIcon, 
-    name: "Agriculture and Supply Chain Management", 
-    description: "Offering insights and solutions to enhance productivity and competitiveness.", 
-    href: "/", 
-    background: <img className="absolute -right-20 -top-20 opacity-60" />, 
-    className: "lg:col-start-3 lg:col-end-3 lg:row-start-1 lg:row-end-2", 
-  }, 
-  { 
-    Icon: PersonIcon, 
-    name: "Social Development Programs", 
+    Icon: GlobeIcon, 
+    name: "Social Development and Community Resilience", 
     description: "Focusing on food and nutrition, livelihood enhancement, and inclusive hiring practices.", 
     href: "/", 
     background: <img className="absolute -right-20 -top-20 opacity-60" />, 
-    className: "lg:col-start-3 lg:col-end-3 lg:row-start-2 lg:row-end-4", 
+    className: "lg:col-start-2 lg:col-end-3 lg:row-start-2 lg:row-end-3", 
+  }, 
+  { 
+    Icon: DashboardIcon, 
+    name: "Financial Literacy and Access to Capital", 
+    description: "Facilitating access to finance and improving financial literacy for enterprises.", 
+    href: "/", 
+    background: <img className="absolute -right-20 -top-20 opacity-60" />, 
+    className: "lg:col-start-3 lg:col-end-4 lg:row-start-2 lg:row-end-3", 
+  }, 
+  { 
+    Icon: TargetIcon, 
+    name: "Youth Empowerment and Gender Inclusivity", 
+    description: "Promoting inclusive growth and empowering youth and women entrepreneurs.", 
+    href: "/", 
+    background: <img className="absolute -right-20 -top-20 opacity-60" />, 
+    className: "lg:col-start-1 lg:col-end-2 lg:row-start-4 lg:row-end-5", 
+  }, 
+  { 
+    Icon: MagnifyingGlassIcon, 
+    name: "Market Systems and Commercialization", 
+    description: "Developing market linkages and commercialization strategies for businesses.", 
+    href: "/", 
+    background: <img className="absolute -right-20 -top-20 opacity-60" />, 
+    className: "lg:col-start-2 lg:col-end-3 lg:row-start-3 lg:row-end-4", 
+  }, 
+  { 
+    Icon: CubeIcon, 
+    name: "Technology-Driven Solutions", 
+    description: "Implementing innovative technology solutions for business growth.", 
+    href: "/", 
+    background: <img className="absolute -right-20 -top-20 opacity-60" />, 
+    className: "lg:col-start-3 lg:col-end-4 lg:row-start-3 lg:row-end-4", 
+  }, 
+  { 
+    Icon: ClipboardIcon, 
+    name: "Monitoring and Evaluation", 
+    description: "Providing comprehensive M&E services to track progress and impact.", 
+    href: "/", 
+    background: <img className="absolute -right-20 -top-20 opacity-60" />, 
+    className: "lg:col-start-2 lg:col-end-4 lg:row-start-4 lg:row-end-5", 
   }, 
 ]; 
 
@@ -76,7 +127,7 @@ function BentoDemo() {
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-50 via-white to-indigo-50 overflow-hidden">
+    <div className="min-h-screen bg-gradient-to-br from-[#2e368f]/5 via-white to-[#2e3192]/5 overflow-hidden">
       <Spotlight />
       <Header />
       {/* Hero Section */}
@@ -117,7 +168,7 @@ export default function Home() {
             {/* Logo */}
             <div className="mb-4 sm:mb-6">
               <Image
-                src="/Jale Logo PNG.png"
+                src="/Jale logoo.png"
                 alt="JALE Consultancy Service Logo"
                 width={120}
                 height={120}
@@ -127,40 +178,90 @@ export default function Home() {
             </div>
             
             {/* Main Heading */}
-            <h1 className="text-3xl tracking-tight sm:text-6xl lg:text-9xl mb-4 sm:mb-6 py-2 sm:py-3 break-words" style={{
-              background: 'linear-gradient(135deg, #4a5568 0%, #a0aec0 50%, #e2e8f0 100%)',
-              WebkitBackgroundClip: 'text',
-              WebkitTextFillColor: 'transparent',
-              backgroundClip: 'text',
-              fontFamily: 'Helvetica, Arial, sans-serif',
-              fontWeight: 'bold',
-              lineHeight: '1.2'
-            }}>
+            <motion.h1 
+              initial={{ 
+                opacity: 0, 
+                filter: 'blur(20px)',
+                scale: 0.8
+              }}
+              animate={{ 
+                opacity: 1, 
+                filter: 'blur(0px)',
+                scale: 1
+              }}
+              transition={{
+                duration: 1.5,
+                delay: 0.5,
+                ease: [0.25, 0.46, 0.45, 0.94]
+              }}
+              className="text-3xl tracking-tight sm:text-6xl lg:text-9xl mb-4 sm:mb-6 py-2 sm:py-3 break-words font-sans" 
+              style={{
+                background: 'linear-gradient(135deg, #4a5568 0%, #a0aec0 50%, #e2e8f0 100%)',
+                WebkitBackgroundClip: 'text',
+                WebkitTextFillColor: 'transparent',
+                backgroundClip: 'text',
+                fontWeight: 'bold',
+                lineHeight: '1.2'
+              }}
+            >
               JALE CONSULTANCY
-            </h1>
+            </motion.h1>
             
             {/* Subheading */}
-            <p className="mt-2 sm:mt-4 text-lg sm:text-xl leading-7 sm:leading-9 text-gray-600 max-w-4xl mx-auto px-4">
-              Empower businesses and brands through exceptional solutions that drive growth, resilience, and long-term success.
-
-            </p>
+            <motion.p 
+              initial={{ 
+                opacity: 0, 
+                y: 20,
+                filter: 'blur(10px)'
+              }}
+              animate={{ 
+                opacity: 1, 
+                y: 0,
+                filter: 'blur(0px)'
+              }}
+              transition={{
+                duration: 1.2,
+                delay: 1.2,
+                ease: [0.25, 0.46, 0.45, 0.94]
+              }}
+              className="mt-2 sm:mt-4 text-lg sm:text-xl leading-7 sm:leading-9 text-gray-600 max-w-4xl mx-auto px-4"
+            >
+              Empower businesses by creating exceptional digital experiences and fostering sustainable, competitive enterprises in Ethiopia.
+            </motion.p>
           
             
             {/* CTA Buttons */}
-            <div className="mt-8 sm:mt-12 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-x-8 px-4">
+            <motion.div 
+              initial={{ 
+                opacity: 0, 
+                y: 30,
+                filter: 'blur(8px)'
+              }}
+              animate={{ 
+                opacity: 1, 
+                y: 0,
+                filter: 'blur(0px)'
+              }}
+              transition={{
+                duration: 1,
+                delay: 1.8,
+                ease: [0.25, 0.46, 0.45, 0.94]
+              }}
+              className="mt-8 sm:mt-12 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-x-8 px-4"
+            >
               <a
                 href="#services"
-                className="rounded-md bg-blue-600 px-6 py-3 text-sm font-semibold text-white shadow-sm hover:bg-blue-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 transition-colors"
+                className="rounded-md bg-[#2e368f] px-6 py-3 text-sm font-semibold text-white shadow-sm hover:bg-[#2e3192] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2e368f] transition-colors"
               >
                 Our Services
               </a>
               <a
                 href="#contact"
-                className="text-sm font-semibold leading-6 text-gray-900 hover:text-blue-600 transition-colors"
+                className="text-sm font-semibold leading-6 text-gray-900 hover:text-[#2e368f] transition-colors"
               >
                 Contact Us <span aria-hidden="true">→</span>
               </a>
-            </div>
+            </motion.div>
           </div>
         </motion.div>
       </section>
@@ -217,13 +318,13 @@ export default function Home() {
             className="text-center mb-16"
           >
             <div className="flex justify-center mb-4">
-              <div className="bg-gradient-to-r from-sky-400 to-indigo-600 rounded-full p-[2px] flex items-center justify-center">
+              <div className="bg-gradient-to-r from-[#2e368f] to-[#2e3192] rounded-full p-[2px] flex items-center justify-center">
                 <Badge className="bg-white hover:bg-white text-gray-900 rounded-full border-none">
                   Our Services
                 </Badge>
               </div>
             </div>
-            <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6" style={{fontFamily: 'Helvetica, Arial, sans-serif'}}>
+            <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6 font-sans">
             Core Services
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
@@ -240,13 +341,13 @@ export default function Home() {
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <div className="flex justify-center mb-4">
-              <div className="bg-gradient-to-r from-sky-400 to-indigo-600 rounded-full p-[2px] flex items-center justify-center">
+              <div className="bg-gradient-to-r from-[#2e368f] to-[#2e3192] rounded-full p-[2px] flex items-center justify-center">
                 <Badge className="bg-background hover:bg-background text-foreground rounded-full border-none">
                   Client Support
                 </Badge>
               </div>
             </div>
-            <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6" style={{fontFamily: 'Helvetica, Arial, sans-serif'}}>
+            <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6 font-sans">
               Supports for Our Clients
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
@@ -260,17 +361,17 @@ export default function Home() {
       {/* About Us Section */}
        <About3 
          title="About JALE Consultancy"
-         description="JALE Consultancy Service is a business, entrepreneurship, management, finance and social affairs consulting firm established by certified professionals with over 15 years of experience."
+         description="JALE Consultancy Service is a business, entrepreneurship, management, finance and social affairs consulting firm established by certified professionals. It provides training, consulting, and research services to private, government, and non-government organizations in areas of business, management, entrepreneurship, and social affairs."
          mainImage={{
            src: "/jaleteam.png",
            alt: "JALE Consultancy Team"
          }}
          secondaryImage={{
-           src: "/Jale Logo PNG.png",
+           src: "/kml.png",
            alt: "JALE Consultancy Office"
          }}
          breakout={{
-           src: "/Jale Logo PNG.png",
+           src: "/Jale logoo.png",
            alt: "JALE Consultancy Logo",
            title: "Empowering Businesses Since 2010",
            description: "Providing training, consulting, and research services to private, government, and non-government organizations in areas of business, management, entrepreneurship, and social affairs.",
@@ -280,6 +381,9 @@ export default function Home() {
         
     
        />
+
+      {/* Our Team Section */}
+      <OurTeam />
 
       {/* Contact Section */}
       <section id="contact" className="py-20 px-4 bg-gray-50">
@@ -292,13 +396,13 @@ export default function Home() {
             className="text-center mb-16"
           >
             <div className="flex justify-center mb-4">
-              <div className="bg-gradient-to-r from-sky-400 to-indigo-600 rounded-full p-[2px] flex items-center justify-center">
+              <div className="bg-gradient-to-r from-[#2e368f] to-[#2e3192] rounded-full p-[2px] flex items-center justify-center">
                 <Badge className="bg-white hover:bg-white text-gray-900 rounded-full border-none">
                   Contact Us
                 </Badge>
               </div>
             </div>
-            <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6" style={{fontFamily: 'Helvetica, Arial, sans-serif'}}>
+            <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6 font-sans">
               Get in Touch
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">

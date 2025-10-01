@@ -36,7 +36,7 @@ export const Component = () => {
             >
             <div className='relative flex flex-col items-start justify-center ml-4 gap-0'>
                 <p className='-rotate-1 ml-4 mb-1 text-base-content'>Strategic Planning</p>
-                <h3 className='-rotate-1 text-2xl sm:whitespace-nowrap font-semibold text-center px-6 py-2 bg-blue-500 text-white rounded-full'>Growth Strategy</h3>
+                <h3 className='-rotate-1 text-2xl sm:whitespace-nowrap font-semibold text-center px-6 py-2 bg-[#2e368f] text-white rounded-full'>Growth Strategy</h3>
               </div>  
               <div className={`w-full object-fill rounded-xl flex items-end justify-end p-4 transition-opacity duration-300 ${activeCard === 0 ? 'opacity-100' : 'opacity-0 md:group-hover:opacity-100'}`}>
                 <p className="text-base text-base-content/80 max-w-xs text-right leading-relaxed font-medium">Comprehensive business planning and strategic roadmaps to accelerate your company's growth trajectory.</p>
@@ -49,7 +49,7 @@ export const Component = () => {
             >
               <div className='flex flex-col items-center justify-center gap-1'>
                 <p className='rotate-6 mb-1 text-base-content'>Funding Solutions</p>
-                <h3 className='rotate-6 text-2xl font-semibold text-center px-6 py-2 bg-blue-500 text-white rounded-full'>Access to Finance</h3>
+                <h3 className='rotate-6 text-2xl font-semibold text-center px-6 py-2 bg-[#2e368f] text-white rounded-full'>Access to Finance</h3>
                 
               </div>  
 
@@ -65,7 +65,7 @@ export const Component = () => {
             
             <div className='flex flex-col items-center justify-center gap-1'>
               <p className='-rotate-3 mb-1 text-base-content'>Brand & Promotion</p>
-              <h3 className='-rotate-3 text-2xl font-semibold text-center px-6 py-2 bg-blue-500 text-white rounded-full'>Marketing</h3>
+              <h3 className='-rotate-3 text-2xl font-semibold text-center px-6 py-2 bg-[#2e368f] text-white rounded-full'>Marketing</h3>
               
             </div>
             <div className={`w-full object-fill rounded-xl flex items-end justify-center p-4 transition-opacity duration-300 ${activeCard === 2 ? 'opacity-100' : 'opacity-0 md:group-hover:opacity-100'}`}>
@@ -80,7 +80,7 @@ export const Component = () => {
             >
               <div className='flex flex-col items-center justify-center gap-1'>
                 <p className='-rotate-3 mb-1 text-base-content'>Operations & HR</p>
-                <h3 className='-rotate-3 text-2xl font-semibold text-center px-6 py-2 bg-blue-500 text-white rounded-full'>Business Operations</h3>
+                <h3 className='-rotate-3 text-2xl font-semibold text-center px-6 py-2 bg-[#2e368f] text-white rounded-full'>Business Operations</h3>
               </div>
               <div className={`w-full flex items-end justify-center p-4 transition-opacity duration-300 ${activeCard === 3 ? 'opacity-100' : 'opacity-0 md:group-hover:opacity-100'}`}>
                 <p className="text-base text-base-content/80 max-w-xs text-center leading-relaxed font-medium">Streamline operations and optimize human resources for maximum efficiency and productivity.</p>
@@ -93,7 +93,7 @@ export const Component = () => {
             >
               <div className='flex flex-col items-center justify-center gap-1'>
                 <p className='rotate-6 mb-1 text-base-content'>Future Planning</p>
-                <h3 className='rotate-6 text-2xl font-semibold text-center px-6 py-2 bg-blue-500 text-white rounded-full'>Succession Planning</h3>
+                <h3 className='rotate-6 text-2xl font-semibold text-center px-6 py-2 bg-[#2e368f] text-white rounded-full'>Succession Planning</h3>
               </div>
               <div className={`w-full flex items-end justify-center p-4 transition-opacity duration-300 ${activeCard === 4 ? 'opacity-100' : 'opacity-0 md:group-hover:opacity-100'}`}>
                 <p className="text-base text-base-content/80 max-w-xs text-center leading-relaxed font-medium">Prepare for the future with comprehensive succession and transition planning strategies.</p>
@@ -106,7 +106,7 @@ export const Component = () => {
             >
               <div className='flex flex-col items-center justify-center gap-1'>
                 <p className='rotate-2 mb-1 text-base-content'>Structure Design</p>
-                <h3 className='rotate-2 text-2xl font-semibold text-center px-6 py-2 bg-blue-500 text-white rounded-full'>Organizational Structure</h3>
+                <h3 className='rotate-2 text-2xl font-semibold text-center px-6 py-2 bg-[#2e368f] text-white rounded-full'>Organizational Structure</h3>
               </div>
               <div className={`w-full flex items-end justify-center p-4 transition-opacity duration-300 ${activeCard === 5 ? 'opacity-100' : 'opacity-0 md:group-hover:opacity-100'}`}>
                 <p className="text-base text-base-content/80 max-w-xs text-center leading-relaxed font-medium">Design optimal organizational structures that enhance communication and operational efficiency.</p>
@@ -119,7 +119,7 @@ export const Component = () => {
             >
               <div className='flex flex-col items-center justify-center gap-1'>
                 <p className='-rotate-2 mb-1 text-base-content'>Digital Transformation</p>
-                <h3 className='-rotate-2 text-2xl font-semibold text-center px-6 py-2 bg-blue-500 text-white rounded-full'>Digitalizing</h3>
+                <h3 className='-rotate-2 text-2xl font-semibold text-center px-6 py-2 bg-[#2e368f] text-white rounded-full'>Digitalizing</h3>
               </div>
               <div className={`w-full flex items-end justify-center p-4 transition-opacity duration-300 ${activeCard === 6 ? 'opacity-100' : 'opacity-0 md:group-hover:opacity-100'}`}>
                 <p className="text-base text-base-content/80 max-w-xs text-center leading-relaxed font-medium">Transform your business with cutting-edge digital solutions and modern technology integration.</p>

@@ -25,7 +25,7 @@ export const BorderBeamText = ({
   return (
     <div
       className={cn(
-        "relative inline-block overflow-hidden rounded-lg bg-gradient-to-r from-blue-50 to-indigo-50 p-1",
+        "relative inline-block overflow-hidden rounded-lg bg-gradient-to-r from-[#2e368f]/10 to-[#2e3192]/10 p-1",
         className
       )}
       style={{

@@ -36,7 +36,7 @@ export const Header = () => {
                                 aria-label="home"
                                 className="flex gap-2 items-center">
                                 <Image
-                                    src="/Jale Logo PNG.png"
+                                    src="/Jale logoo.png"
                                     alt="JALE Consultancy Service Logo"
                                     width={32}
                                     height={32}

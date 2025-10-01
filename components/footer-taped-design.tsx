@@ -1,6 +1,6 @@
 import { cn } from "@/lib/utils";
 import { useState } from "react";
-
+import Image from 'next/image';
 import Link from 'next/link'
 
 
@@ -26,9 +26,15 @@ export const Component = () => {
           <div className='flex flex-col items-start gap-2'>
           <Link
             href="/"
-            className="flex flex-row gap-1 items-center justify-start text-2xl font-display font-extrabold text-base-content"
+            className="flex flex-row gap-2 items-center justify-start text-2xl font-sans font-extrabold text-base-content"
           >
-            
+            <Image
+              src="/Jale logoo.png"
+              alt="JALE Consultancy Service Logo"
+              width={32}
+              height={32}
+              className="rounded-md"
+            />
             JALE CONSULTANCY
           </Link>
           <p className='text-neutral/50 font-medium text-base w-full md:w-4/5'>A professional consulting firm specializing in business, finance, entrepreneurship, and social development. Creating lasting impact through training, advisory, and research services.</p>
@@ -37,7 +43,7 @@ export const Component = () => {
           <div className='flex flex-col md:mx-4 md:flex-row gap-2 md:gap-20 items-start md:items-start'>
 
           <div className='flex flex-col gap-1 md:gap-4'>
-          <h4 className='uppercase font-display text-md text-neutral/50 font-semibold'>Quick Links</h4>
+          <h4 className='uppercase font-sans text-md text-neutral/50 font-semibold'>Quick Links</h4>
           <div className="flex flex-wrap md:flex-col gap-2 text-sm text-neutral items-start ">
             <Link className='text-neutral/50 whitespace-nowrap font-medium' href="/">Home</Link>
             <Link className='text-neutral/50 whitespace-nowrap font-medium' href="#contact">Contact Us</Link>
